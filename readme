@@ -1,0 +1,45 @@
+# Sistema de Modulación AM
+
+## Descripción
+
+Este proyecto consiste en la implementación de un sistema básico de
+modulación en amplitud (AM) utilizando Python.
+
+El programa genera una señal de información, una señal portadora y
+posteriormente realiza la modulación.
+
+También se analiza el comportamiento de la señal cuando se agregan
+diferentes niveles de ruido y distorsión.
+
+## Librerías utilizadas
+
+- NumPy
+- Matplotlib
+- SciPy
+
+## Funcionamiento
+
+El programa realiza las siguientes acciones:
+
+1. Genera la señal de información.
+2. Genera la señal portadora.
+3. Realiza la modulación AM.
+4. Grafica las señales en el dominio del tiempo.
+5. Analiza la señal en el dominio de la frecuencia.
+6. Agrega ruido.
+7. Agrega distorsión.
+8. Compara los resultados.
+
+## Parámetros
+
+Frecuencia de información: 1 kHz
+
+Frecuencia de portadora: 10 kHz
+
+Frecuencia de muestreo: 200 kHz
+
+## Objetivo
+
+El objetivo es observar de manera práctica cómo funciona la
+modulación AM y analizar los efectos que producen el ruido y la
+distorsión en una señal de comunicación.
